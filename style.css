@@ -1,0 +1,65 @@
+:root{--s0:#0c0a08;--s1:#16130f;--s2:#201b16;--s3:#2a241d;--s4:#373027;--l1:#352e26;--l2:#7a6c58;
+--i1:#f0e8da;--i2:#cdbfa8;--i3:#a69880;--lamp:#e6b35c;--lamp-soft:#3b2d17;--on-lamp:#1d150a;color-scheme:dark}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--s0);color:var(--i1);font:17px/1.55 "Alegreya Sans",system-ui,sans-serif}
+a{color:var(--i1);text-decoration-color:var(--l2);text-underline-offset:3px}
+a:hover{text-decoration-color:var(--lamp)}
+a:focus-visible{outline:2px solid var(--lamp);outline-offset:2px}
+.wrap{max-width:960px;margin:0 auto;padding:0 16px}
+header.top{border-bottom:1px solid var(--l1);background:var(--s1)}
+header.top .wrap{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 22px;padding-top:14px;padding-bottom:12px}
+.mark{font:700 24px/1.1 "Alegreya SC",Georgia,serif;letter-spacing:.04em;color:var(--i1);text-decoration:none}
+nav{display:flex;flex-wrap:wrap;gap:4px 18px;font:500 15px/1.4 "Alegreya Sans SC","Alegreya Sans",sans-serif;letter-spacing:.06em}
+nav a{color:var(--i2);text-decoration:none;padding:2px 0;border-bottom:2px solid transparent}
+nav a[aria-current=page]{color:var(--i1);border-bottom-color:var(--lamp)}
+main{padding:28px 0 48px}
+h1,h2,h3{font-family:"Alegreya SC",Georgia,serif;font-weight:500;color:var(--i1);margin:0}
+h1{font-size:34px;line-height:1.15;margin-bottom:8px}
+h2{font-size:24px;margin:36px 0 12px;padding-bottom:6px;border-bottom:1px solid var(--l1)}
+h3{font-size:19px;margin:22px 0 8px}
+p{margin:0 0 12px}
+.lede{color:var(--i2);font-family:Alegreya,Georgia,serif;font-size:19px;max-width:44em}
+.muted{color:var(--i3)}
+.small{font-size:14px}
+.panel{background:var(--s1);padding:18px 20px;clip-path:polygon(10px 0,100% 0,100% calc(100% - 10px),calc(100% - 10px) 100%,0 100%,0 10px)}
+.goal{background:var(--lamp-soft);padding:20px 22px;margin-top:18px;clip-path:polygon(16px 0,100% 0,100% calc(100% - 16px),calc(100% - 16px) 100%,0 100%,0 16px)}
+.goal h2{border:0;margin:0 0 6px;padding:0;color:var(--lamp)}
+.goal p{color:var(--i1);font-family:Alegreya,Georgia,serif}
+.banner{border-left:3px solid var(--lamp);background:var(--s1);padding:10px 14px;margin:14px 0 6px;color:var(--i2)}
+.meter{height:8px;background:var(--s3);margin:6px 0 4px;position:relative}
+.meter>span{position:absolute;left:0;top:0;bottom:0;background:var(--i2)}
+.goal .meter{background:var(--s1)}
+.goal .meter>span{background:var(--lamp)}
+.areas{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:10px}
+.areas li{background:var(--s1);padding:12px 14px 10px;clip-path:polygon(5px 0,100% 0,100% calc(100% - 5px),calc(100% - 5px) 100%,0 100%,0 5px)}
+.areas a{text-decoration:none;font-weight:500}
+.areas .count{float:right;color:var(--i3);font-size:14px}
+ul.tasks{list-style:none;margin:0;padding:0}
+ul.tasks li{display:flex;gap:12px;padding:10px 0;border-bottom:1px solid var(--l1)}
+ul.tasks li:last-child{border-bottom:0}
+.t-title{font-weight:500;color:var(--i1)}
+.t-note{color:var(--i2);font-size:16px}
+.t-meta{color:var(--i3);font-size:14px;margin-top:2px}
+.t-dates{color:var(--i2)}
+.box{flex:none;width:18px;height:18px;margin-top:4px;border:2px solid var(--l2);position:relative}
+.box.done{border-color:var(--i3);background:var(--s3)}
+.box.done::after{content:"";position:absolute;left:4px;top:0;width:5px;height:10px;border:solid var(--i1);border-width:0 2px 2px 0;transform:rotate(45deg)}
+.box.in-progress{border-color:var(--lamp);background:linear-gradient(90deg,var(--lamp) 50%,transparent 50%)}
+.box.idea{border-style:dashed;border-color:var(--l2)}
+li.now .t-title{color:var(--lamp)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.shots{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px;margin:0;padding:0;list-style:none}
+figure{margin:0;background:var(--s1)}
+figure img{display:block;width:100%;height:auto;background:var(--s2)}
+.shots figure img{aspect-ratio:16/10;object-fit:contain;background:var(--s0)}
+figcaption{padding:10px 12px 12px;color:var(--i2);font-size:15px}
+figcaption .when{display:block;color:var(--i3);font:500 13px/1.4 "Alegreya Sans SC","Alegreya Sans",sans-serif;letter-spacing:.06em;margin-bottom:2px}
+figcaption .what{display:block;color:var(--i1);font-weight:500}
+.log figure{margin:0 0 22px}
+.log figure img{max-height:80vh;object-fit:contain;background:var(--s0)}
+.stats{display:flex;flex-wrap:wrap;gap:8px 28px;margin:10px 0 0;color:var(--i2)}
+.stats b{color:var(--i1);font:500 22px/1 "Alegreya SC",Georgia,serif;margin-right:6px}
+details summary{cursor:pointer;color:var(--i2);padding:6px 0}
+footer{border-top:1px solid var(--l1);color:var(--i3);font-size:14px;padding:16px 0 28px}
+@media (max-width:520px){body{font-size:16px}h1{font-size:28px}h2{font-size:21px}.goal,.panel{padding:16px}}
