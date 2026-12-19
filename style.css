@@ -26,6 +26,12 @@ p{margin:0 0 12px}
 .goal{background:var(--lamp-soft);padding:20px 22px;margin-top:18px;clip-path:polygon(16px 0,100% 0,100% calc(100% - 16px),calc(100% - 16px) 100%,0 100%,0 16px)}
 .goal h2{border:0;margin:0 0 6px;padding:0;color:var(--lamp)}
 .goal p{color:var(--i1);font-family:Alegreya,Georgia,serif}
+.tracks{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,310px),1fr));gap:16px}
+.tracks section{background:var(--s1);padding:14px 16px}
+.tracks h3{margin:0 0 8px;color:var(--lamp)}
+.tracks .tasks{margin:0}
+.tracks .tasks li:last-child{border-bottom:0;padding-bottom:0}
+.tracks .t-meta{font-weight:600}
 .banner{border-left:3px solid var(--lamp);background:var(--s1);padding:10px 14px;margin:14px 0 6px;color:var(--i2)}
 .meter{height:8px;background:var(--s3);margin:6px 0 4px;position:relative}
 .meter>span{position:absolute;left:0;top:0;bottom:0;background:var(--i2)}
