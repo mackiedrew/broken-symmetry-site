@@ -63,6 +63,9 @@ figcaption{padding:10px 12px 12px;color:var(--i2);font-size:15px}
 figcaption .when{display:block;color:var(--i3);font:500 13px/1.4 "Alegreya Sans SC","Alegreya Sans",sans-serif;letter-spacing:.06em;margin-bottom:2px}
 figcaption .what{display:block;color:var(--i1);font-weight:500}
 .log figure{margin:0 0 22px}
+.log article{max-width:44em;margin:0 0 20px;padding-left:16px;border-left:2px solid var(--l2)}
+.log article h3{margin:0 0 4px;color:var(--lamp)}
+.log article p{color:var(--i2);margin:0}
 .log figure img{max-height:80vh;object-fit:contain;background:var(--s0)}
 .stats{display:flex;flex-wrap:wrap;gap:8px 28px;margin:10px 0 0;color:var(--i2)}
 .stats b{color:var(--i1);font:500 22px/1 "Alegreya SC",Georgia,serif;margin-right:6px}
